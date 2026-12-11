@@ -682,6 +682,66 @@
       width: min(520px, 42vw);
     }
 
+    /* Slide 3: strengthen headline scale and keep the copy balanced with the image. */
+    .raya-hero .hero-copy-3 {
+      width: min(620px, 46vw);
+    }
+
+    .raya-hero .hero-copy-3 .eyebrow {
+      font-size: 12px;
+      letter-spacing: .2em;
+      margin-bottom: 18px;
+    }
+
+    .raya-hero .hero-copy-3 :is(h1,h2) {
+      font-size: clamp(42px, 4.6vw, 64px);
+      line-height: 1.08;
+      margin-bottom: 20px;
+      max-width: 620px;
+    }
+
+    .raya-hero .hero-copy-3 p {
+      max-width: 540px;
+      font-size: clamp(15px, 1.15vw, 18px);
+      line-height: 1.7;
+    }
+
+    @media (min-width: 768px) and (max-width: 900px) {
+      .raya-hero .hero-copy-3 {
+        width: min(560px, 62vw);
+      }
+      .raya-hero .hero-copy-3 :is(h1,h2) {
+        font-size: clamp(40px, 5.2vw, 48px);
+      }
+      .raya-hero .hero-copy-3 p {
+        font-size: 15px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .raya-hero .hero-copy-3 {
+        left: 22px;
+        right: 22px;
+        bottom: 82px;
+        width: auto;
+        max-width: 560px;
+      }
+      .raya-hero .hero-copy-3 .eyebrow {
+        font-size: 10px;
+        margin-bottom: 12px;
+      }
+      .raya-hero .hero-copy-3 :is(h1,h2) {
+        font-size: clamp(34px, 9vw, 42px) !important;
+        line-height: 1.08;
+        margin-bottom: 12px;
+      }
+      .raya-hero .hero-copy-3 p {
+        font-size: 14px !important;
+        line-height: 1.55;
+        max-width: 38ch;
+      }
+    }
+
     /* Slide 2: keep the complete product image visible without cropping or zooming. */
     .raya-hero .hero-slide-product {
       background: #f3eee5;
